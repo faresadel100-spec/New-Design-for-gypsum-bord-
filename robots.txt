@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://faresadel100-spec.github.io/New-Design-for-gypsum-bord-/sitemap.xml

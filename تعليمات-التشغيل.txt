@@ -1,0 +1,28 @@
+تحديث معرض أعمال نيو ديزاين
+
+محتويات الحزمة:
+- index.html: الصفحة الرئيسية بعد إضافة معرض الأعمال.
+- admin.html: لوحة إدارة المعرض من الموبايل.
+- gallery.json: ملف بيانات المشاريع.
+- images/projects/: مجلد صور المشاريع.
+- logo.webp و robots.txt و sitemap.xml: ملفات الموقع الحالية.
+
+طريقة النشر على GitHub:
+1) افتح مستودع faresadel100-spec/New-Design-for-gypsum-bord.
+2) ارفع الملفات الموجودة داخل هذه الحزمة إلى جذر المستودع، واستبدل index.html القديم، وأضف admin.html و gallery.json ومجلد images/projects.
+3) انتظر انتهاء GitHub Pages من النشر.
+4) افتح رابط الموقع ثم أضف /admin.html في آخر الرابط لفتح لوحة الإدارة.
+
+إعداد مفتاح الإدارة:
+1) من GitHub افتح Settings > Developer settings > Personal access tokens > Fine-grained tokens.
+2) أنشئ Token جديدًا، وحدد المستودع New-Design-for-gypsum-bord فقط.
+3) Repository permissions: اجعل Contents = Read and write، واترك باقي الصلاحيات على No access. Metadata للقراءة فقط تلقائيًا.
+4) أنشئ المفتاح، ثم أدخله في لوحة إدارة الموقع. لا تشاركه مع أحد.
+5) المفتاح يُحفظ في sessionStorage للجلسة الحالية فقط، ولا يُكتب داخل كود الموقع. عند الانتهاء اضغط تسجيل الخروج.
+
+بعد الاتصال:
+- ارفع صورة أو عدة صور للمشروع.
+- اكتب العنوان ونوع الخدمة والمنطقة والوصف.
+- يمكنك تعديل بيانات المشروع أو حذف المشروع وصورته.
+
+ملاحظة: هذه اللوحة تستخدم GitHub API لتحديث ملفات المستودع مباشرة؛ لذلك لن تعمل قبل نشر الملفات وإنشاء Fine-grained token بصلاحية Contents Read and write للمستودع المحدد فقط.
