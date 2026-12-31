@@ -15,7 +15,7 @@
 <button class="btn light" id="logout">تسجيل الخروج</button>
 </div></div>
 <script>
-const OWNER='faresadel100-spec', REPO='New-Design-for-gypsum-bord-', BRANCH='main';
+const OWNER='faresadel100-spec-', REPO='New-Design-for-gypsum-bord-', BRANCH='main';
 const $=id=>document.getElementById(id);let token=sessionStorage.getItem('nd_admin_token')||'';let projects=[];
 function status(id,msg,type=''){const el=$(id);el.textContent=msg;el.className='status '+type}
 function b64utf8(str){return btoa(unescape(encodeURIComponent(str)))}
